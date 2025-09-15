@@ -1,0 +1,14 @@
+C:\Users\Zuleta\TallerHerencia\bin\Debug\net8.0\TallerHerencia.exe
+C:\Users\Zuleta\TallerHerencia\bin\Debug\net8.0\TallerHerencia.deps.json
+C:\Users\Zuleta\TallerHerencia\bin\Debug\net8.0\TallerHerencia.runtimeconfig.json
+C:\Users\Zuleta\TallerHerencia\bin\Debug\net8.0\TallerHerencia.dll
+C:\Users\Zuleta\TallerHerencia\bin\Debug\net8.0\TallerHerencia.pdb
+C:\Users\Zuleta\TallerHerencia\obj\Debug\net8.0\TallerHerencia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zuleta\TallerHerencia\obj\Debug\net8.0\TallerHerencia.AssemblyInfoInputs.cache
+C:\Users\Zuleta\TallerHerencia\obj\Debug\net8.0\TallerHerencia.AssemblyInfo.cs
+C:\Users\Zuleta\TallerHerencia\obj\Debug\net8.0\TallerHerencia.csproj.CoreCompileInputs.cache
+C:\Users\Zuleta\TallerHerencia\obj\Debug\net8.0\TallerHerencia.dll
+C:\Users\Zuleta\TallerHerencia\obj\Debug\net8.0\refint\TallerHerencia.dll
+C:\Users\Zuleta\TallerHerencia\obj\Debug\net8.0\TallerHerencia.pdb
+C:\Users\Zuleta\TallerHerencia\obj\Debug\net8.0\TallerHerencia.genruntimeconfig.cache
+C:\Users\Zuleta\TallerHerencia\obj\Debug\net8.0\ref\TallerHerencia.dll
